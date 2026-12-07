@@ -1,0 +1,33 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0b0f14;color:#e6edf3;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;padding:18px 22px;max-width:1180px;margin:auto}
+h1{font-size:24px;letter-spacing:1px}h1 span{color:#58a6ff}
+header p{color:#8b949e;font-size:12px;margin:4px 0 12px}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:#58a6ff;margin-bottom:6px}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:10px}
+.kpi{background:#161b22;border:1px solid #30363d;border-radius:6px;padding:8px 10px}
+.kpi .l{color:#8b949e;font-size:10px;text-transform:uppercase}
+.kpi .v{font-size:20px;font-weight:700}
+.kpi .s{color:#8b949e;font-size:10px}
+.strip,.box{background:#161b22;border:1px solid #30363d;border-radius:6px;padding:9px 11px;margin-bottom:10px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+table{width:100%;border-collapse:collapse;font-size:12px}
+#board{font-size:11.5px}
+#board td,#board th{padding:2px 4px}
+td,th{padding:3px 6px;text-align:left;white-space:nowrap}
+th{color:#8b949e;font-weight:400;border-bottom:1px solid #30363d;cursor:pointer}
+tbody tr{cursor:pointer}tbody tr:hover{background:#1c2128}
+.n{text-align:right;font-variant-numeric:tabular-nums}
+.ok{color:#3fb950}.bad{color:#f85149}.mut{color:#8b949e}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px;align-items:center}
+input,select,button{background:#0d1117;color:#e6edf3;border:1px solid #30363d;border-radius:5px;padding:5px 8px;font:inherit}
+button{cursor:pointer}button:hover{border-color:#58a6ff}
+.tableWrap{overflow-x:auto}
+#shown{color:#8b949e;font-size:11px;margin-top:6px}
+#drawer{position:fixed;top:0;right:0;width:min(480px,94vw);height:100%;overflow:auto;background:#0d1117;border-left:1px solid #30363d;padding:18px;z-index:10}
+#drawerClose{position:absolute;top:8px;right:12px;font-size:22px;background:none;border:none}
+#drawer h3{font-size:17px;margin-bottom:4px}
+#drawer h4{font-size:12px;color:#58a6ff;text-transform:uppercase;margin:14px 0 5px}
+#drawer ol{padding-left:20px}#drawer li{margin-bottom:7px}
+#drawer p{margin-bottom:6px}
+.tag{display:inline-block;border:1px solid #30363d;border-radius:4px;padding:1px 7px;font-size:11px;margin-right:5px}
+@media(max-width:760px){.kpis{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}}
